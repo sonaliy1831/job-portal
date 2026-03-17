@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Job Portal</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">
+JobPortal
+</div>
+
+<div class="nav-links">
+<a href="/post_job">Post a Job</a>
+<a href="/admin_dashboard">Dashboard</a>
+<a href="/jobs">Jobs</a>
+<a href="/dashboard">My Applications</a>
+<a href="/add_job">Post Job</a>
+<a href="/logout">Logout</a>
+</div>
+
+</div>
+
+<div class="main-container">
+{% block content %}{% endblock %}
+</div>
+
+</body>
+</html>

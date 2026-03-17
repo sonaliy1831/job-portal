@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply Job</title>
+
+    <style>
+
+    body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+        background:#f4f6fb;
+    }
+
+    /* Navbar */
+
+    .navbar{
+        background:#2c3e50;
+        padding:18px 40px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+
+    .logo{
+        color:white;
+        font-size:22px;
+        font-weight:bold;
+    }
+
+    .nav-links a{
+        color:white;
+        margin-left:25px;
+        text-decoration:none;
+    }
+
+    /* Form Container */
+
+    .container{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:80vh;
+    }
+
+    .form-box{
+        background:white;
+        padding:40px;
+        border-radius:12px;
+        width:400px;
+        box-shadow:0 6px 20px rgba(0,0,0,0.1);
+        text-align:center;
+    }
+
+    .form-box h2{
+        margin-bottom:20px;
+        color:#2c3e50;
+    }
+
+    .file-input{
+        margin:20px 0;
+    }
+
+    .form-box button{
+        width:100%;
+        padding:12px;
+        background:#27ae60;
+        border:none;
+        color:white;
+        font-size:16px;
+        border-radius:6px;
+        cursor:pointer;
+    }
+
+    .form-box button:hover{
+        background:#1e8449;
+    }
+
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+    <div class="logo">JobPortal</div>
+
+    <div class="nav-links">
+        <a href="/jobs">Jobs</a>
+        <a href="/applications">My Applications</a>
+    </div>
+</div>
+
+<!-- Upload Section -->
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h2>Upload Resume</h2>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            <div class="file-input">
+                <input type="file" name="resume" required>
+            </div>
+
+            <button type="submit">Submit Application</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+
+    <style>
+
+    body{
+        margin:0;
+        font-family: Arial;
+        background:#f4f6fb;
+    }
+
+    .navbar{
+        background:#2c3e50;
+        padding:18px 40px;
+        color:white;
+        font-size:20px;
+    }
+
+    .container{
+        width:90%;
+        margin:auto;
+        margin-top:40px;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+        background:white;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    th, td{
+        padding:15px;
+        text-align:left;
+        border-bottom:1px solid #ddd;
+    }
+
+    th{
+        background:#3498db;
+        color:white;
+    }
+
+    tr:hover{
+        background:#f1f1f1;
+    }
+
+    a{
+        color:#3498db;
+        text-decoration:none;
+    }
+
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    Admin Dashboard
+</div>
+
+<div class="container">
+
+    <h2>All Applications</h2>
+
+    <table>
+        <tr>
+            <th>Job</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Resume</th>
+        </tr>
+
+        {% for row in data %}
+        <tr>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>
+    <a href="/static/uploads/{{ row[4] }}" target="_blank">View Resume</a>
+            </td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</div>
+
+</body>
+</html>

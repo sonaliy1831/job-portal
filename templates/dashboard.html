@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="page-title">My Applications</h2>
+
+<ul class="application-list">
+
+{% for job in jobs %}
+
+<li>{{ job.title }}</li>
+
+{% endfor %}
+
+</ul>
+
+{% endblock %}

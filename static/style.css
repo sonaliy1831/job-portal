@@ -1,0 +1,191 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6f9;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#2c3e50;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:20px;
+font-weight:bold;
+}
+
+.nav-links a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.nav-links a:hover{
+color:#3498db;
+}
+
+/* MAIN CONTAINER */
+
+.main-container{
+width:80%;
+margin:auto;
+margin-top:40px;
+}
+
+/* AUTH PAGES */
+
+.auth-box{
+background:white;
+padding:30px;
+width:350px;
+margin:auto;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.15);
+text-align:center;
+}
+
+.auth-box input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:5px;
+}
+
+.auth-box button{
+width:100%;
+padding:10px;
+background:#3498db;
+border:none;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.auth-box button:hover{
+background:#2980b9;
+}
+
+/* JOB CARDS */
+
+.job-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.job-card{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.job-card h3{
+margin-top:0;
+}
+
+.apply-btn{
+background:#27ae60;
+color:white;
+padding:8px 15px;
+border-radius:5px;
+text-decoration:none;
+}
+
+.view-btn{
+background:#3498db;
+color:white;
+padding:8px 15px;
+border-radius:5px;
+text-decoration:none;
+margin-right:10px;
+}
+
+.apply-btn:hover{
+background:#1e8449;
+}
+
+.view-btn:hover{
+background:#2980b9;
+}
+
+/* SEARCH BAR */
+
+.search-bar{
+margin-bottom:30px;
+}
+
+.search-bar input{
+padding:8px;
+width:250px;
+}
+
+.search-bar button{
+padding:8px 15px;
+}
+
+/* DASHBOARD */
+
+.application-list{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* APPLY PAGE */
+
+.apply-container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:70vh;
+}
+
+.apply-card{
+background:white;
+padding:40px;
+width:400px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.15);
+text-align:center;
+}
+
+.apply-card h2{
+margin-bottom:10px;
+}
+
+.apply-subtitle{
+color:#777;
+margin-bottom:25px;
+}
+
+.file-upload input{
+padding:10px;
+border:1px solid #ddd;
+border-radius:5px;
+width:100%;
+margin-bottom:20px;
+}
+
+.apply-submit{
+background:#27ae60;
+border:none;
+color:white;
+padding:10px 20px;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+width:100%;
+}
+
+.apply-submit:hover{
+background:#1e8449;
+}

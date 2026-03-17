@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Applications</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f4f6fb;
+}
+
+.container{
+    width:70%;
+    margin:auto;
+    margin-top:50px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>My Applications</h2>
+
+{% for app in applications %}
+
+<div class="card">
+<h3>{{ app[0] }}</h3>
+
+<a href="/uploads/{{ app[1] }}" target="_blank">
+View Resume
+</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+</html>

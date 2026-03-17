@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Job</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f4f6fb;
+        }
+
+        /* Navbar */
+
+        .navbar{
+            background:#2c3e50;
+            padding:18px 40px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:22px;
+            font-weight:bold;
+        }
+
+        .nav-links a{
+            color:white;
+            margin-left:25px;
+            text-decoration:none;
+        }
+
+        .nav-links a:hover{
+            text-decoration:underline;
+        }
+
+        /* Form Container */
+
+        .container{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            margin-top:60px;
+        }
+
+        .form-card{
+            background:white;
+            padding:40px;
+            width:500px;
+            border-radius:10px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:25px;
+            color:#2c3e50;
+        }
+
+        label{
+            font-weight:bold;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:10px;
+            margin-top:5px;
+            margin-bottom:15px;
+            border:1px solid #ccc;
+            border-radius:6px;
+        }
+
+        textarea{
+            height:90px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:#3498db;
+            border:none;
+            color:white;
+            font-size:16px;
+            border-radius:6px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#2980b9;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+    <div class="logo">JobPortal</div>
+
+    <div class="nav-links">
+        <a href="/jobs">Jobs</a>
+        <a href="/applications">My Applications</a>
+        <a href="/post_job">Post Job</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+
+<!-- Form -->
+
+<div class="container">
+
+<div class="form-card">
+
+<h2>Add New Job</h2>
+
+<form method="POST">
+
+<label>Job Title</label>
+<input type="text" name="title" required>
+
+<label>Company</label>
+<input type="text" name="company" required>
+
+<label>Location</label>
+<input type="text" name="location" required>
+
+<label>Salary</label>
+<input type="text" name="salary">
+
+<label>Description</label>
+<textarea name="description"></textarea>
+
+<button type="submit">Post Job</button>
+
+</form>
+
+</div>
+</div>
+
+</body>
+</html>

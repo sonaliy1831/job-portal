@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6fb;
+}
+
+table{
+width:80%;
+margin:auto;
+margin-top:50px;
+border-collapse:collapse;
+background:white;
+}
+
+th,td{
+padding:12px;
+border:1px solid #ddd;
+text-align:left;
+}
+
+th{
+background:#2c3e50;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2 style="text-align:center;">All Job Applications</h2>
+
+<table>
+
+<tr>
+<th>User</th>
+<th>Job</th>
+<th>Resume</th>
+</tr>
+
+{% for app in applications %}
+
+<tr>
+<td>{{ app[0] }}</td>
+<td>{{ app[1] }}</td>
+<td>
+<a href="/uploads/{{ app[2] }}" target="_blank">
+View Resume
+</a>
+</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>
